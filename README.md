@@ -1,5 +1,8 @@
 ## Hi there 👋
-
+- 🌱 Currently learning Python, SQL and Power BI.
+- 📊 Interested in data analysis, visualisation and open data.
+- 💡 Enjoy solving problems and discovering patterns in data.
+- 🦋 Passionate about nature, biodiversity and photography.
 <!--
 **maresoomets/maresoomets** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
